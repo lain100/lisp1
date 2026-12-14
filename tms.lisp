@@ -1,8 +1,8 @@
 (require :split-sequence)
 (use-package :split-sequence)
 
-(loop as file in '("../講師給与・報酬_202606_01960.csv"
-                   "../講師給与・報酬_202606_01961.csv")
+(loop as file in '("/mnt/c/Users/lain2_lmpkaur/OneDrive/デスクトップ/講師給与・報酬_202611_01960.csv"
+                   "/mnt/c/Users/lain2_lmpkaur/OneDrive/デスクトップ/講師給与・報酬_202611_01961.csv")
   do (With-open-file (in file)
        (read-line in nil)
        (loop with props = (split-sequence #\, (read-line in nil))
